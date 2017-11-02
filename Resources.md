@@ -1,0 +1,1 @@
+Podcast interview with the creator of TimeScaleDB - [listen](https://www.oreilly.com/ideas/a-scalable-time-series-database-that-supports-sql)
